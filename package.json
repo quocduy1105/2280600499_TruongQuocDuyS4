@@ -1,0 +1,11 @@
+{
+  "name": "soft-delete-blog",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "json-server --watch db.json --port 3000",
+    "dev": "live-server public"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}
